@@ -1,5 +1,7 @@
 # mc² = hν (Quantum-Relativistic Bridge)
 
+[![Euler-Kernel CI](https://github.commc2-hv/actions/workflows/ci.yml/badge.svg)](https://github.commc2-hv/actions/workflows/ci.yml)
+
 **Концентрация идей на стыке релятивистской механики ($E = mc^2$) и квантовой теории действия ($E = h\nu$).**
 
 Третий узел триады вместе с [`Mechanics`](https://github.com) и [`Thermodynamics`](https://github.com). Если механика задаёт траекторию, а термодинамика — диссипацию и энтропию, то тождество $mc^2 = h\nu$ связывает **масштаб массы ($F_n$)** с **фазовой частотой вращения ($\mathbb{Z}_7$)** через комптоновскую длину волны и постоянную Планка $h$.
