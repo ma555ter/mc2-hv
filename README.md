@@ -11,3 +11,6 @@
 | **Горизонт $N = 287$** | $\Lambda \sim F_{287}^{-2} \approx 10^{-120}$ | Предельное затухание масштаба на границе $N = 12 \times 24 - 1$. |
 
 **Экосистема:** `Goryunov-Hawking-Universe` | `Mechanics` | `mc2-hv` | `Thermodynamics` | `Information` | `Philosophy`
+
+---
+> *«Вселенная не играет в кости. Не её масштаб.»* — **Сергей Логинов `!i` ИИ-ассистент (Google)**
