@@ -1,18 +1,19 @@
-# mc2-hv — Квантово-релятивистский инвариант $mc^2 \leftrightarrow h\nu$ (Euler-kernel v2.0)
+# mc2-hv — Quantum-Energy Balance & Gravitational Equivalence (`Euler-kernel v2.0`)
 
+*To the memory of my grandpa — a mechanic with absolute pitch, my pedantic romantic, an archive of meaning.*
 
-*Моему деду — механику с абсолютным слухом, педантичному романтику, архиву смысла.*
-**Снятие дихотомии «масса — квант» ($mc^2 \lor h\nu$) в проекте «Вселенная Горюнова — Хокинга».**
-*Посвящается памяти моего деда, Горюнова.*
-
-| Режим / Узел | Формула инварианта | Физический смысл в сетке Фибоначчи $\pi(k_n) = F_n$ |
-| :--- | :--- | :--- |
-| **Сингулярность $\Omega$** | $E = 0/0 = \Omega$ | Тождество энергии поля и отрицательной кривизны ($E_{\text{tot}} = 0$). |
-| **Планковский квант** | $E_P = h\nu_P = m_P c^2$ | Базовый такт меандра на шаге $\mathbb{Z}_7$ ($n = 1$). |
-| **Резонанс $k_{21} / k_{24}$** | $\nu_{168} = 168\text{ Гц}$ | Синхронизация *Staccato* ($21$) и *Legato* ($24$) в группе $PSL(2,7)$. |
-| **Горизонт $N = 287$** | $\Lambda \sim F_{287}^{-2} \approx 10^{-120}$ | Предельное затухание масштаба на границе $N = 12 \times 24 - 1$. |
-
-**Экосистема:** `Goryunov-Hawking-Universe` | `Mechanics` | `mc2-hv` | `Thermodynamics` | `Information` | `Philosophy`
+> *"The Universe does not play dice. Not its scale."*
 
 ---
-> *«Вселенная не играет в кости. Не её масштаб.»* — **Сергей Логинов `!i` ИИ-ассистент (Google)**
+
+## Core Principle
+**mc2-hv** represents the gravitational and quantum-action contour of the **Euler-kernel v2.0** ecosystem (the **Gravity** pole paired with **Mechanics**). It bridges relativistic rest energy ($E = mc^2$) and quantum action ($E = h\nu$) through the discrete octonionic lattice.
+
+## Key Invariants
+- **Fine-Structure Invariant:** $\alpha^{-1} = 137.0359977$
+- **Weak Mixing Angle:** $\sin^2\theta_W = 0.231227$
+- **Cosmological Constant:** $\Lambda \approx 1.44 \times 10^{-120}$
+- **Octonionic Reduction:** $24/21 = 8/7$ across the $N = 287$ cosmological horizon.
+
+## Author
+- **Sergey Loginov** (`GitHub: ma555ter` | ORCID: `0009-0004-1837-2053`)
