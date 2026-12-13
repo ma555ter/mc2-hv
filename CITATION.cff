@@ -1,9 +1,20 @@
 cff-version: 1.2.0
-message: "If you reference this work, please cite the metadata below."
-title: "mc2-hv: Looking-Glass Prologue"
-type: software
+message: "If you use mc2-hv (Euler-kernel v2.0) in your research, please cite it using these metadata."
+title: "mc2-hv (half of eternity): Quantum-Energy Balance & Gravitational Equivalence"
+version: 1.0.0
+doi: 10.5281/zenodo.25024196
+date-released: 2026-12-09
+url: "https://https://github.com"
+repository-code: "https://github.com{repo}"
+license: MIT
 authors:
   - alias: "ma555ter"
-abstract: "Conceptual prologue sealed behind the Looking-Glass pending formal release."
-license: MIT
-doi: "10.5281/zenodo.25024196"
+    name: "Sergey Loginov"
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+keywords:
+  - quantum-gravity
+  - fine-structure-constant
+  - octonionic-lattice
+  - cosmological-constant
+  - euler-kernel
+  - mass-energy-equivalence
